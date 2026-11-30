@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRM + 1C — объединение клиентов</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 60px auto; padding: 0 20px; color: #1d2733; }
+    code { background: #eef2f6; padding: 2px 6px; border-radius: 4px; }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 24px 0; }
+    .stat { border: 1px solid #dce3ea; border-radius: 10px; padding: 14px 16px; }
+    .stat b { display: block; font-size: 24px; }
+  </style>
+</head>
+<body>
+  <h1>CRM + 1C: объединение клиентов без дублей</h1>
+  <p>Результат доступен как JSON: <a href="result.json"><code>result.json</code></a>.</p>
+  <div class="stats">
+    <div class="stat">Уникальных клиентов <b>16</b></div>
+    <div class="stat">Объединено записей <b>7</b></div>
+    <div class="stat">Отброшено записей <b>5</b></div>
+    <div class="stat">Загружено CRM / 1C <b>17 / 11</b></div>
+  </div>
+  <p>Код и описание алгоритма — в <a href="https://github.com/droogdkpw-commits/crm-1c-merge">репозитории</a>.</p>
+</body>
+</html>
